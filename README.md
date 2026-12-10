@@ -2,7 +2,7 @@
 
 <p><strong>Final-year Computer Science &amp; Engineering student · Full-stack web developer (React, Node.js, Express) · Exploring GenAI &amp; Data Science</strong></p>
 
-I'm in the final year of my B.E. in Computer Science & Engineering at SAL Engineering & Technical Institute, Ahmedabad (affiliated to GTU), with a GTU Minor/Honours in Data Science, graduating May 2027. I build responsive web apps with React on the front end and Node.js / Express on the back end, and I'm currently learning data science with Python and how to put generative AI to work in real products.
+I'm in the final year of my B.E. in Computer Science & Engineering at SAL Engineering & Technical Institute, Ahmedabad (affiliated to GTU), with a GTU Minor in Data Science, graduating May 2027. I build responsive web apps with React on the front end and Node.js / Express on the back end, and I'm currently learning data science with Python and how to put generative AI to work in real products.
 
 **I'm open to a Semester-8 internship in web development, backend or AI** — remote, or on-site in Ahmedabad.
 
@@ -25,7 +25,7 @@ I'm in the final year of my B.E. in Computer Science & Engineering at SAL Engine
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
 | **Portfolio** | My personal site: projects, skills and certificates in one place | React, Vite | [Live](https://rishi-joshi.vercel.app) · [Code](https://github.com/rishijoshi123/portfolio) |
-| **Food Ordering App** | Food delivery app with menu search, cart and auth, running on the web through Expo | React Native, Expo, TypeScript, NativeWind, Zustand, Appwrite | [Live](https://food-ordering-app.vercel.app) · [Code](https://github.com/rishijoshi123/food-ordering-app) |
+| **Food Ordering App** | Food delivery app with menu search, cart and auth, running on the web through Expo | React Native, Expo, TypeScript, NativeWind, Zustand, Appwrite | [Live](https://rishi-food-ordering.vercel.app) · [Code](https://github.com/rishijoshi123/food-ordering-app) |
 | **Keeper App** | Google Keep–style notes app: add, view and delete notes | React, Vite | [Live](https://rishi-keeper-app.vercel.app) · [Code](https://github.com/rishijoshi123/keeper-app) |
 | **Simon Game** | The classic memory game: repeat an ever-growing sequence of colours and sounds | HTML, CSS, JavaScript, jQuery | [Live](https://rishi-simon-game.vercel.app) · [Code](https://github.com/rishijoshi123/simon_game) |
 | **Drum Kit** | Playable drum kit driven by keyboard and mouse events | HTML, CSS, JavaScript | [Live](https://rishi-drum-kit.vercel.app) · [Code](https://github.com/rishijoshi123/drum-kit) |
