@@ -1,8 +1,8 @@
 <h1>Hi, I'm Rishi Joshi</h1>
 
-<p><strong>Final-year Computer Science &amp; Engineering student · Full-stack web developer (React, Node.js, Express) · Exploring GenAI</strong></p>
+<p><strong>Final-year Computer Science &amp; Engineering student · Full-stack web developer (React, Node.js, Express) · Exploring GenAI &amp; Data Science</strong></p>
 
-I'm in the final year of my B.E. in Computer Science & Engineering at SAL Engineering & Technical Institute, Ahmedabad (CGPA 7.8/10, graduating May 2027). I build responsive web apps with React on the front end and Node.js / Express on the back end, and I'm currently learning how to put generative AI to work in real products.
+I'm in the final year of my B.E. in Computer Science & Engineering at SAL Engineering & Technical Institute, Ahmedabad (affiliated to GTU), with a GTU Minor/Honours in Data Science, graduating May 2027. I build responsive web apps with React on the front end and Node.js / Express on the back end, and I'm currently learning data science with Python and how to put generative AI to work in real products.
 
 **I'm open to a Semester-8 internship in web development, backend or AI** — remote, or on-site in Ahmedabad.
 
@@ -18,7 +18,7 @@ I'm in the final year of my B.E. in Computer Science & Engineering at SAL Engine
   <a href="https://skillicons.dev"><img alt="HTML, CSS, JavaScript, React, Node.js, Express, Bootstrap, Git, GitHub, Python, C, VS Code, Vercel" src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,bootstrap,git,github,python,c,vscode,vercel&perline=13"></a>
 </p>
 
-**Front end:** HTML5, CSS3, JavaScript (ES6+), React, Bootstrap · **Back end:** Node.js, Express · **Languages:** JavaScript, Python (basic), C (basic) · **Tools:** Git, GitHub, VS Code, Vercel · **Learning:** Generative AI
+**Front end:** HTML5, CSS3, JavaScript (ES6+), React, Bootstrap · **Back end:** Node.js, Express · **Languages:** JavaScript, Python (basic), C (basic) · **Tools:** Git, GitHub, VS Code, Vercel · **Learning:** Data Science (Python, pandas), Generative AI
 
 ## Featured projects
 
